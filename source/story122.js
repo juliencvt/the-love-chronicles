@@ -24,6 +24,7 @@ N(`Elle pleure, bien sûr. Toi aussi. Mr Hale vous tend à chacune un mouchoir p
  N(`L'équipage vote, comme le veulent les articles. Pour la première fois de l'histoire du *Siren's Due*, il y a un second élu à l'unanimité. Fanchon te passe autour du cou une chaîne avec un sifflet de bosco en argent.`,`The crew votes, as the articles require. For the first time in the *Siren's Due*'s history, a first mate is elected unanimously. Fanchon hangs a chain with a silver bosun's whistle around your neck.`),
  D('nan','h',`Je reste quartier-maître. Toi, tu donnes les ordres, et moi je vérifie qu'ils sont bons. Ça te va, chérie ?`,`I stay quartermaster. You give the orders, and I check they're good ones. Suit you, chérie?`),
  N(`Quand le *Siren's Due* quitte la baie, toutes voiles dehors, {li1} te laisse la barre. {a:Il|Elle} se place derrière toi, comme dans la tempête. Ses mains ne se posent pas sur les tiennes. Elles se posent sur ta taille. Et {a:il|elle} murmure à ton oreille :`,`As the *Siren's Due* leaves the bay under full sail, {li1} gives you the helm. {a:He|She} stands behind you, as in the storm. {a:His|Her} hands don't cover yours. They settle at your waist. And {a:he|she} murmurs in your ear:`),
+ {cg:'horizon',li:'li1'},
  D('li1','s',`Où va-t-on, mon cœur ?`,`Where are we going, my heart?`),
  D('mc','s',`Là où il n'y a encore rien sur les cartes.`,`Where there's nothing on the charts yet.`),
 ],[
@@ -38,6 +39,7 @@ N(`Elle pleure, bien sûr. Toi aussi. Mr Hale vous tend à chacune un mouchoir p
   D('li1','h',`{a:Henry|Eleanor} ! Si tu ne la rends pas heureuse, je te retrouve, et cette fois, je ne baisse pas mon sabre !`,`{a:Henry|Eleanor}! If you don't make her happy, I'll find you, and this time I won't lower my cutlass!`),
   D('li2','h',`Je sais, {a:Gabriel|Scarlett} ! C'est pour ça que je vais faire très attention !`,`I know, {a:Gabriel|Scarlett}! That's why I'll be very careful!`),
   N(`Quand *La Fiancée* quitte la baie, {li2} te passe la barre, et se place derrière toi. Ses bras t'entourent. Son menton se pose sur ton épaule. Et {a:il|elle} murmure, dans un portugais épouvantable, le compliment qu'{a:il|elle} avait préparé depuis le premier jour. Tu ne comprends pas un mot. Tu n'en as pas besoin.`,`As *The Betrothed* leaves the bay, {li2} gives you the helm and stands behind you. {a:His|Her} arms enfold you. {a:His|Her} chin rests on your shoulder. And {a:he|she} murmurs, in dreadful Portuguese, the compliment {a:he|she}'d prepared since the very first day. You don't understand a word. You don't need to.`),
+  {cg:'horizon',li:'li2'},
  ],[
   {bg:'ship',mus:'tender',card:['Capitaine','Captain'],sub:['',''],where:['L\'Hirondelle','The Swallow']},
   {st:['nan','mc']},

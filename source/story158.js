@@ -56,6 +56,7 @@ N(`Un silence tombe sur le navire. Les ombres se sont arrêtées. Toutes. Elles 
 D('matthias','s',`Alors… par les pouvoirs qui me sont conférés par… euh… par rien du tout, en fait, mais personne n'est là pour se plaindre… je vous déclare unis.`,`Then… by the powers vested in me by… er… by nothing at all, actually, but no one's here to complain… I pronounce you joined.`),
 N(`Il ferme son livre. Ses yeux brillent. Il prend une grande inspiration, comme un homme qui attend ce moment depuis toute sa vie.`,`He closes his book. His eyes are shining. He takes a deep breath, like a man who's been waiting for this moment all his life.`),
 D('matthias','h',`Vous pouvez vous embrasser.`,`You may kiss.`),
+{cg:'oui'},
 {end:158}
 );
 })();
