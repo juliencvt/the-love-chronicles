@@ -4,7 +4,7 @@ STORY.push(
 {st:['mc']},
 N(`Le soleil monte. La maison s'éveille autour de toi : les poules dans le jardin, Zabeth qui fait chauffer du café, Kit qui ronfle dans le hamac de la véranda. Et toi, tu es assise au bord du lit, la main de {lv} dans la tienne.`,`The sun climbs. The house wakes around you: hens in the garden, Zabeth heating coffee, Kit snoring in the veranda hammock. And you sit on the edge of the bed, {lv}'s hand in yours.`),
 N(`{a:Il|Elle} dort. Paisiblement. Une mèche de cheveux en travers du front. Tu la repousses. {a:Il|Elle} ne bouge pas. Sur le mur, derrière {a:lui|elle}, sa demi-ombre est si pâle qu'on la voit à peine.`,`{a:He|She} sleeps. Peacefully. A lock of hair across {a:his|her} forehead. You brush it back. {a:He|She} doesn't stir. On the wall behind {a:him|her}, {a:his|her} half-shadow is so faint you can barely see it.`),
-N(`Tu lui parles. Tu ne sais pas s'{a:il|elle} t'entend. Tu fais comme Zabeth avec sa mère. Tu fais comme si.`,`You talk to {a:him|her}. You don't know if {a:he|she} can hear you. You do as Zabeth does with her mother. You pretend.`),
+N(`Tu lui parles. Tu ne sais pas {a:s'il|si elle} t'entend. Tu fais comme Zabeth avec sa mère. Tu fais comme si.`,`You talk to {a:him|her}. You don't know if {a:he|she} can hear you. You do as Zabeth does with her mother. You pretend.`),
 D('mc','s',`Tu te souviens de la première fois qu'on s'est vus ? J'avais envie de te détester. Je n'y suis jamais arrivée. Tu étais trop… toi. Alors je t'interdis de dormir pour toujours. Tu m'entends ? Je te l'interdis.`,`Do you remember the first time we met? I wanted to hate you. I never managed it. You were too… you. So I forbid you to sleep forever. Do you hear me? I forbid it.`),
 ...IF('pFanchonSaved',[
  {st:['nan','mc']},
@@ -17,7 +17,7 @@ D('mc','s',`Tu te souviens de la première fois qu'on s'est vus ? J'avais envie 
  {st:['clemence','mc']},
  N(`La porte s'ouvre. Zabeth entre, avec deux tasses de café. Elle t'en tend une. Elle s'assoit à côté de toi, sur le lit. Elle regarde {lv}, puis toi.`,`The door opens. Zabeth comes in with two cups of coffee. She hands you one. She sits beside you on the bed. She looks at {lv}, then at you.`),
  D('clemence','s',`Pendant vingt ans, j'ai parlé à une dormeuse. Je connais. Le plus dur, ce n'est pas le silence. C'est l'espoir. Il fait plus mal que tout.`,`For twenty years I've talked to a sleeper. I know. The hardest thing isn't the silence. It's hope. It hurts more than anything.`),
- D('mc','s',`J'ai peur. S'{a:il|elle} ne se réveille pas…`,`I'm scared. If {a:he|she} doesn't wake…`),
+ D('mc','s',`J'ai peur. {a:S'il|Si elle} ne se réveille pas…`,`I'm scared. If {a:he|she} doesn't wake…`),
  D('clemence','n',`{a:Il|Elle} se réveillera ce soir. Et cette nuit, vous brisez la malédiction. Et demain matin, peut-être… peut-être que ma mère ouvrira les yeux. Fanchon y croyait. Moi aussi, maintenant. Grâce à vous.`,`{a:He|She}'ll wake tonight. And tonight you'll break the curse. And tomorrow morning, perhaps… perhaps my mother will open her eyes. Fanchon believed it. So do I, now. Thanks to you.`),
  N(`Elle te prend la main. Vous restez assises là, toutes les deux, au chevet des gens que vous aimez.`,`She takes your hand. You sit there, both of you, at the bedside of the people you love.`),
 ]),

@@ -33,7 +33,7 @@ C('m45',1,[
   N(`{lv} referme lentement la main sur la bague. {a:Il|Elle} se relève, très droit{a:|e}, très pâle.`,`{lv} slowly closes {a:his|her} hand over the ring. {a:He|She} rises, very straight, very pale.`),
   D('lv','s',`Je crois que je le savais. Depuis Hyde Park. Je ne voulais pas le voir.`,`I think I knew. Since Hyde Park. I didn't want to see it.`),
   {st:['ot','mc']},
-  N(`Tu traverses la terrasse jusqu'à {ot}, qui ne bouge pas, comme s'{a:il|elle} avait peur que le moindre geste brise le rêve.`,`You cross the terrace to {ot}, who doesn't move, as if afraid the slightest gesture might shatter the dream.`),
+  N(`Tu traverses la terrasse jusqu'à {ot}, qui ne bouge pas, comme {a:s'il|si elle} avait peur que le moindre geste brise le rêve.`,`You cross the terrace to {ot}, who doesn't move, as if afraid the slightest gesture might shatter the dream.`),
   D('ot','o',`Tu… moi ? Vraiment ?`,`You… me? Really?`),
   D('mc','h',`Toi. Demande-moi. Correctement, cette fois.`,`You. Ask me. Properly, this time.`),
   D('ot','h',`Je n'ai pas de bague. Je n'avais rien prévu. Je… Épouse-moi, {first}. Avec ce ruban en attendant.`,`I don't have a ring. I hadn't planned anything. I… Marry me, {first}. With this ribbon for now.`),
