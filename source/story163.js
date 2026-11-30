@@ -17,8 +17,10 @@ N(`La veille du départ, Zabeth prépare un dernier repas. Le plus grand de tous
   {t:[`« Merci, Fanchon. Pour tout. Pour m'avoir appris à être capitaine. »`,`"Thank you, Fanchon. For everything. For teaching me to be a captain."`],fx:{rep:3},r:[N(`Fanchon secoue la tête. « Je ne t'ai rien appris, chérie. Tu savais déjà tout. J'ai juste ouvert la porte. » Puis elle te serre dans ses bras, très fort, et elle tourne les talons avant que tu voies ses larmes. Mais tu les as vues quand même.`,`Fanchon shakes her head. "I taught you nothing, chérie. You already knew it all. I just opened the door." Then she hugs you very tight and turns on her heel before you can see her tears. But you saw them anyway.`)]}
  ]),
 ],[
- {st:['clemence','mc']},
+ {st:['clemence','mere']},
  N(`Après le repas, Zabeth t'emmène marcher sur la plage, avec sa mère, qui s'appuie à son bras. La vieille dame marche lentement. Elle a encore du mal. Mais elle regarde tout, avec des yeux émerveillés, comme une enfant.`,`After the meal Zabeth takes you walking on the beach with her mother, who leans on her arm. The old lady walks slowly. It's still hard for her. But she looks at everything with wondering eyes, like a child.`),
+ D('mere','h',`La mer n'a pas changé. Moi, j'ai pris vingt ans d'un coup. Elle, rien. Elle est bien polie.`,`The sea hasn't changed. Me, I took twenty years in one go. Her, nothing. She's very well-mannered.`),
+ {st:['clemence','mc']},
  D('clemence','s',`Fanchon aurait voulu être là. Elle aurait voulu voir maman se réveiller. Elle a passé sa vie à chercher ce navire. Et c'est toi qui l'as trouvé.`,`Fanchon would have wanted to be here. She'd have wanted to see Maman wake. She spent her life looking for that ship. And you're the one who found it.`),
  D('mc','s',`Je crois qu'elle était là. D'une certaine façon.`,`I think she was here. In a way.`),
  N(`La vieille dame s'arrête. Elle te prend la main, et y glisse quelque chose. Le ruban de Martinique. Celui de Fanchon. Elle referme tes doigts dessus.`,`The old lady stops. She takes your hand and slips something into it. The Martinique ribbon. Fanchon's. She closes your fingers over it.`),

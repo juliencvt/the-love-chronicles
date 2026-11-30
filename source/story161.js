@@ -28,6 +28,9 @@ N(`Vous dansez. Toute la nuit. Des danses créoles que tu ne connais pas, que Za
 ...IF('pFanchonSaved',[
  {st:['nan','mc']},
  N(`À un moment, tu vois Fanchon assise à une table, à côté de sa mère. Elle lui tient la main. Elle lui montre les gens, un par un, et lui raconte leur histoire. Quand elle te montre, sa mère te regarde longtemps, puis te fait un petit signe de la tête. Fanchon lève son verre vers toi. Elle ne dit rien. Elle n'a pas besoin.`,`At one point you see Fanchon sitting at a table beside her mother. She's holding her hand. She's pointing people out one by one, telling her their stories. When she points to you, her mother looks at you a long time, then gives you a little nod. Fanchon raises her glass to you. She says nothing. She doesn't need to.`),
+ {st:['mere','nan']},
+ D('mere','h',`C'est toi, la petite du gouverneur ? Celle qui a ramené mon ombre ?`,`So you're the governor's girl? The one who brought my shadow back?`),
+ D('mere','s',`Vingt ans que je dormais. Et la première chose que je vois en ouvrant les yeux, c'est ma Fanchon, toute grise, qui pleure comme une enfant. Merci, ma fille.`,`Twenty years asleep. And the first thing I see when I open my eyes is my Fanchon, gone all grey, crying like a child. Thank you, child.`),
 ],[]),
 {st:['matthias','ot']},
 N(`Matthias, lui, est le héros de la soirée. Tout le village veut entendre l'histoire du mariage. Il la raconte vingt fois, en l'embellissant un peu plus à chaque fois. À la vingtième, il y a un dragon. {ot} pleure de rire à côté de lui.`,`Matthias is the hero of the evening. The whole village wants to hear about the wedding. He tells it twenty times, embellishing a little more each time. By the twentieth there's a dragon. {ot} is crying with laughter beside him.`),
