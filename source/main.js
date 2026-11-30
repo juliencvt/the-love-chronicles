@@ -95,12 +95,16 @@ const PICS={vandijk:{src:'assets/vandijk.webp',w:987,h:1500,eye:[470,154,46],wai
  samantha:{src:'assets/samantha.webp',w:648,h:1500,eye:[295,156,48],waist:.42},
  sam:{src:'assets/sam.webp',w:677,h:1500,eye:[315,127,48],waist:.42},
  jack:{src:'assets/jack.webp',w:682,h:1500,eye:[273,117,48],waist:.42},
- jackie:{src:'assets/jackie.webp',w:643,h:1500,eye:[277,127,48],waist:.42}};
-const HWPREP=['hwmc1','hwmc2','hwmc3','hwmc4','hwmc5'];
+ jackie:{src:'assets/jackie.webp',w:643,h:1500,eye:[277,127,48],waist:.42},
+ hwmm1:{src:'assets/hwmm1.webp',w:613,h:1500,eye:[246,128,60],waist:.42},
+ hwmm2:{src:'assets/hwmm2.webp',w:589,h:1500,eye:[253,128,60],waist:.42},
+ hwmm3:{src:'assets/hwmm3.webp',w:582,h:1500,eye:[239,128,60],waist:.42},
+ hwmm4:{src:'assets/hwmm4.webp',w:600,h:1500,eye:[244,128,60],waist:.42}};
+const HWPREP=['hwmc1','hwmc2','hwmc3','hwmc4','hwmc5'],HWMPREP=['hwmm1','hwmm2','hwmm3','hwmm4'];
 const PREP=[{gown:{src:'assets/pmc1_gown.webp',w:1029,h:1500,eye:[412,182,64],waist:.42},pirate:{src:'assets/pmc1_pirate.webp',w:841,h:1500,eye:[376,145,62],waist:.42}},{gown:{src:'assets/pmc2_gown.webp',w:1030,h:1500,eye:[376,146,60],waist:.42},pirate:{src:'assets/pmc2_pirate.webp',w:893,h:1500,eye:[385,134,60],waist:.42}},{gown:{src:'assets/pmc3_gown.webp',w:1055,h:1500,eye:[412,164,60],waist:.42},pirate:{src:'assets/pmc3_pirate.webp',w:840,h:1500,eye:[335,140,60],waist:.42}},{gown:{src:'assets/pmc4_gown.webp',w:997,h:1500,eye:[393,158,60],waist:.42},pirate:{src:'assets/pmc4_pirate.webp',w:812,h:1500,eye:[372,164,60],waist:.42}},{gown:{src:'assets/pmc5_gown.webp',w:1042,h:1500,eye:[405,158,60],waist:.42},pirate:{src:'assets/pmc5_pirate.webp',w:839,h:1500,eye:[334,140,60],waist:.42}}];
 const PIRX={nan:'fanchon',gov:'pere',clemence:'zabeth',hargreave:'hargreave',thorne:'thorne',sidonie:'sidonie',mere:'mere',tiago:'tiago',celeste:'celeste',bebe:'bebe',lettie:'lettie',kit:'kit',matthias:'matthias',vandijk:'vandijk',hale:'hale',blackwood:'blackwood',pell:'pell',esteban:'esteban',anne:'anne',uncle:'ashcombe'};
-const preOf=P=>{if(CUR=='pirate'){if(P.look==null)return null;const L=PREP[Math.min(P.look,PREP.length-1)];const g=S&&P===S.p&&S.sid=='pirate'&&S.chap&&![121,126,127,128,143,161].includes(S.chap)&&(S.chap>=106||(S.chap>=104&&S.f.pBreeches));return g?L.pirate:L.gown}if(CUR=='hollywood')return P.look==null?null:PICS[HWPREP[Math.min(P.look,4)]];return (PRE[P.body]&&PRE[P.body].length&&P.look!=null)?PRE[P.body][P.look]:null};
-const LOOKS=P=>CUR=='pirate'?PREP.map(x=>x.gown):CUR=='hollywood'?HWPREP.map(x=>PICS[x]):PRE[P.body];
+const preOf=P=>{if(CUR=='pirate'){if(P.look==null)return null;const L=PREP[Math.min(P.look,PREP.length-1)];const g=S&&P===S.p&&S.sid=='pirate'&&S.chap&&![121,126,127,128,143,161].includes(S.chap)&&(S.chap>=106||(S.chap>=104&&S.f.pBreeches));return g?L.pirate:L.gown}if(CUR=='hollywood'){if(P.look==null)return null;const L=P.body=='m'?HWMPREP:HWPREP;return PICS[L[Math.min(P.look,L.length-1)]]}return (PRE[P.body]&&PRE[P.body].length&&P.look!=null)?PRE[P.body][P.look]:null};
+const LOOKS=P=>CUR=='pirate'?PREP.map(x=>x.gown):CUR=='hollywood'?(P.body=='m'?HWMPREP:HWPREP).map(x=>PICS[x]):PRE[P.body];
 const MASKSVG=(fill,trim)=>`<svg viewBox="-65 -26 130 52"><path fill-rule="evenodd" d="M-65 -4 C-58 -26 -12 -24 0 -10 C12 -24 58 -26 65 -4 C58 20 14 22 0 10 C-14 22 -58 20 -65 -4 Z M-39 0 a14 9 0 1 0 28 0 a14 9 0 1 0 -28 0 Z M11 0 a14 9 0 1 0 28 0 a14 9 0 1 0 -28 0 Z" fill="${fill}" stroke="${trim}" stroke-width="2"/><path d="M58 -10 C76 -30 74 -48 60 -60 C64 -40 60 -22 58 -10 Z" fill="${trim}" opacity=".9" transform="scale(.8)"/></svg>`;
 const MK={"f1": {"src": "assets/mk_mcf.webp", "l": 29.785, "t": 0.903, "w": 26.137, "ox": 24.69, "oy": 69.9, "r": -3.34}, "f2": {"src": "assets/mk_mcf.webp", "l": 28.121, "t": 2.348, "w": 30.886, "ox": 24.69, "oy": 69.9, "r": -3.2}, "f3": {"src": "assets/mk_mcf.webp", "l": 29.188, "t": 4.863, "w": 27.401, "ox": 24.69, "oy": 69.9, "r": -6.94}, "f4": {"src": "assets/mk_mcf.webp", "l": 29.092, "t": 1.946, "w": 29.6, "ox": 24.69, "oy": 69.9, "r": -3.23}, "f5": {"src": "assets/mk_mcf.webp", "l": 29.39, "t": -0.097, "w": 30.859, "ox": 24.69, "oy": 69.9, "r": -3.99}, "m1": {"src": "assets/mk_mcm.webp", "l": 18.158, "t": 2.163, "w": 45.636, "ox": 40.98, "oy": 64.74, "r": -6.65}, "m2": {"src": "assets/mk_mcm.webp", "l": 19.446, "t": 1.681, "w": 48.848, "ox": 40.98, "oy": 64.74, "r": -7.53}, "m3": {"src": "assets/mk_mcm.webp", "l": 21.763, "t": 1.998, "w": 44.447, "ox": 40.98, "oy": 64.74, "r": -8.25}, "m4": {"src": "assets/mk_mcm.webp", "l": 20.469, "t": 2.259, "w": 47.194, "ox": 40.98, "oy": 64.74, "r": -7.6}, "edmund": {"src": "assets/mk_greengold.webp", "l": 28.237, "t": 4.292, "w": 33.006, "ox": 28.0, "oy": 62.41, "r": -2.68}, "philippe": {"src": "assets/mk_greengold.webp", "l": 28.046, "t": 5.074, "w": 43.186, "ox": 28.0, "oy": 62.41, "r": -4.34}, "perceval": {"src": "assets/mk_bluegold.webp", "l": 28.79, "t": 5.428, "w": 47.059, "ox": 27.9, "oy": 62.51, "r": -8.91}, "mateo": {"src": "assets/mk_bluegold.webp", "l": 29.506, "t": 2.49, "w": 35.607, "ox": 27.9, "oy": 62.51, "r": -5.96}, "rosalind": {"src": "assets/mk_pink.webp", "l": 30.424, "t": 0.638, "w": 45.312, "ox": 24.73, "oy": 69.87, "r": -3.52}, "nell": {"src": "assets/mk_pink.webp", "l": 31.196, "t": -0.177, "w": 45.41, "ox": 24.73, "oy": 69.87, "r": -2.46}, "mother": {"src": "assets/mk_mother.webp", "l": 46.874, "t": 0.849, "w": 24.133, "ox": 21.41, "oy": 62.25, "r": 2.18}, "prudence": {"src": "assets/mk_prudence.webp", "l": 27.089, "t": 2.342, "w": 35.431, "ox": 24.27, "oy": 63.65, "r": -7.81}, "peregrine": {"src": "assets/mk_peregrine.webp", "l": 26.743, "t": 1.745, "w": 36.537, "ox": 24.31, "oy": 63.67, "r": -4.33}, "queen": {"src": "assets/mk_queen.webp", "l": 22.167, "t": 3.978, "w": 20.839, "ox": 31.09, "oy": 58.2, "r": -9.83}, "duchess": {"src": "assets/mk_duchess.webp", "l": 22.511, "t": 4.849, "w": 22.47, "ox": 31.19, "oy": 58.52, "r": -6.57}};
 function picHTML(pr,mask){const k=pr.src.slice(7,-5),q=MK[k];return `<img src="${pr.src}" alt="" draggable="false">${mask&&q?`<img class="pm" src="${q.src}" alt="" style="left:${q.l}%;top:${q.t}%;width:${q.w}%;transform-origin:${q.ox}% ${q.oy}%;transform:rotate(${q.r}deg)">`:''}`}
@@ -158,7 +162,7 @@ function nameOf(id){id=RID(id);const P=S.p;return {mc:P.first,father:L2(['Père'
 function fmt(s){const P=S.p,en=OPT.lang=='en',gi={m:0,f:1,n:2}[P.pron],ai=P.attr=='m'?0:1,ti=P.body=='m'?0:1;
  return s.replace(/\{(\w+)(?::([^}]*))?\}/g,(m,k,a)=>{
   if(k=='h'&&a!=null){const q=a.split('|');return '\u0001'+q[0]+'\u0002'+(q[1]||q[0])+'\u0003'}
-  if(a!=null){const p=a.split('|'),i=k=='g'?gi:k=='a'?ai:k=='b'?((P.attr=='f'||S.f.pBabyGirl)?1:0):ti;return p[Math.min(i,p.length-1)]}
+  if(a!=null){const p=a.split('|'),i=k=='g'?gi:k=='a'?ai:k=='p'?((P.body!='m'&&P.attr=='f')?1:0):k=='b'?((P.attr=='f'||S.f.pBabyGirl)?1:0):ti;return p[Math.min(i,p.length-1)]}
   switch(k){case 'first':return P.first;case 'last':return P.last;case 'e':return en?'':['','e','·e'][gi];
    case 'title':return en?[`Mr ${P.last}`,`Miss ${P.last}`,`${P.first} ${P.last}`][gi]:[`Monsieur ${P.last}`,`Mademoiselle ${P.last}`,`${P.first} ${P.last}`][gi];
    case 'li1':return li1n();case 'li1full':return P.attr=='m'?'Lord Edmund Ashbury':'Lady Rosalind Ashbury';case 'li2':return li2n();case 'li3':return li3n();case 'lv':return ({li1:li1n,li2:li2n,li3:li3n})[LVI()]();case 'ra':return ({li1:li1n,li2:li2n,li3:li3n})[RIV()[0]]();case 'rb':return ({li1:li1n,li2:li2n,li3:li3n})[RIV()[1]]();case 'cx':return S.f.topLi1?li1n():li2n();case 'ot':return OTI()=='li1'?li1n():li2n();case 'fi':return RID('fi')=='li1'?li1n():li2n();case 'rj':return RID('rj')=='li1'?li1n():li2n();case 'kid':return S.p.kid||(en?'the little one':'la petite');case 'tA':return tw()[0];case 'tB':return tw()[1]}return m})}
@@ -409,7 +413,7 @@ function renderCreate(){const t=tr,SL=steps(),sid=SL[cstep];$('cTitle').textCont
  $('cBack').textContent=t('back');$('cNext').textContent=sid=='sum'?t('start'):t('next');
  let h='';const pr=preOf(P);
  if(sid=='id')h=`<div class="fld"><label for="fFirst">${t('first')}</label><input id="fFirst" maxlength="16" autocomplete="off" value="${esc(P.first)}"></div><div class="fld"><label for="fLast">${t('last')}</label><input id="fLast" maxlength="18" autocomplete="off" value="${esc(P.last)}"></div>
-  ${CUR=='pirate'||CUR=='hollywood'?'':`<div class="fld"><span class="lab">${t('pron')}</span>${seg('pron',['f','m','n'],[t('prons')[1],t('prons')[0],t('prons')[2]])}</div>
+  ${CUR=='pirate'?'':CUR=='hollywood'?`<div class="fld"><span class="lab">${L2(['Je joue','I play'])}</span>${seg('body',['f','m'],[L2(['Une héroïne','A heroine']),L2(['Un héros','A hero'])])}</div>`:`<div class="fld"><span class="lab">${t('pron')}</span>${seg('pron',['f','m','n'],[t('prons')[1],t('prons')[0],t('prons')[2]])}</div>
   <div class="fld"><span class="lab">${t('pres')}</span>${seg('body',['f','m'],[t('fem'),t('masc')])}</div>`}
   <div class="fld"><span class="lab">${t('attr')}</span>${seg('attr',['m','f'],[t('men'),t('women')])}</div>
   <div class="note">${t('final')}</div><div class="err">${cerr}</div>`;
@@ -426,7 +430,7 @@ $('cBody').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.o!=null){P.outfit=+b.dataset.o;renderCreate();return}
  if(b.dataset.look!=null){P.look=+b.dataset.look;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x==b));return}
  const k=box.dataset.k;if(!k)return;let v=b.dataset.v;if(!['pron','body','attr','hair'].includes(k))v=+v;
- P[k]=v;if(k=='body'){P.hair=v=='m'?'mshort':'long';P.outfit=0;P.look=0}
+ P[k]=v;if(k=='body'){P.hair=v=='m'?'mshort':'long';P.outfit=0;P.look=0;if(CUR=='hollywood')P.pron=v}
  if(steps()[cstep]=='app'){$('pv').innerHTML=preview();$('panel').innerHTML=tabPanel()}else box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.v==String(v)))});
 $('cBack').onclick=()=>{sfx('click');if(cstep==0){show('menu');renderMenu()}else{cstep--;renderCreate()}};
 $('cNext').onclick=()=>{sfx('click');if(cstep==0&&(!P.first||!P.last)){cerr=tr('needName');renderCreate();return}cerr='';
@@ -437,7 +441,7 @@ $('cNext').onclick=()=>{sfx('click');if(cstep==0&&(!P.first||!P.last)){cerr=tr('
 STORY.splice(0,STORY.length,...STORY.flat(9));
 const STARTS={valcourt:0};STORY.forEach((n,i)=>{if(n.storyStart)STARTS[n.storyStart]=i+1});
 const LBL={};STORY.forEach((n,i)=>{if(n.lb)LBL[n.lb]=i});
-function newState(p){if(CUR=='pirate'||CUR=='hollywood'){p.pron='f';p.body='f'}return {p,sid:CUR,i:STARTS[CUR]||0,v:{li1:0,li2:0,li3:0,rep:0,bess:0},f:{},bg:null,mus:null,st:[],ex:{},masked:false,where:null,maj:[],ts:Date.now()}}
+function newState(p){if(CUR=='pirate'){p.pron='f';p.body='f'}if(CUR=='hollywood'){p.pron=p.body=='m'?'m':'f'}return {p,sid:CUR,i:STARTS[CUR]||0,v:{li1:0,li2:0,li3:0,rep:0,bess:0},f:{},bg:null,mus:null,st:[],ex:{},masked:false,where:null,maj:[],ts:Date.now()}}
 const snap=()=>Object.assign(JSON.parse(JSON.stringify(S)),{ts:Date.now()});
 function autosave(){const v=saves();v.auto=snap();store.set(SK(),v)}
 let mode=null,curBg=null,front='A';
@@ -469,7 +473,7 @@ function run(){for(let g=0;g<400;g++){chapSnap();const n=STORY[S.i];if(!n)return
  if(typeof n.set=='string'&&!n.sp&&!n.ch){S.f[n.set]=1;S.i++;continue}
  if('mask' in n){S.masked=!!n.mask;S.i++;continue}
  if(n.lb){S.i++;continue}
- if(n.if){const fv=n.if=='mcF'?S.p.pron=='f':n.if=='mcN'?S.p.pron=='n':n.if=='fiF'?S.p.attr=='f':S.f[n.if];S.i=fv?LBL[n.go]:S.i+1;continue}
+ if(n.if){const fv=n.if=='mcM'?S.p.body=='m':n.if=='mcF'?S.p.pron=='f':n.if=='mcN'?S.p.pron=='n':n.if=='fiF'?S.p.attr=='f':S.f[n.if];S.i=fv?LBL[n.go]:S.i+1;continue}
  if(n.go){S.i=LBL[n.go];continue}
  if(n.fx){applyFx(n.fx);S.i++;continue}
  if(n.sp){mode='line';showLine(n);autosave();return}
