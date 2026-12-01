@@ -30,9 +30,9 @@ C('p69a',0,[
 ]),
 ...IF('fiF',[
  {st:['lune','lv']},
- N(`À ce moment-là, {kid} sort de l'écoutille en pyjama, les cheveux en bataille, frottant ses yeux. Elle voit le lit. Elle voit son nom. Elle s'arrête net.`,`Just then {kid} climbs out of the hatch in her nightshirt, hair tousled, rubbing her eyes. She sees the bed. She sees her name. She stops dead.`),
- D('lune','a',`C'est… c'est un bateau. C'est MON bateau.`,`It's… it's a ship. It's MY ship.`),
- N(`Elle grimpe dedans avant que quiconque puisse dire un mot. Elle s'allonge, tire la voile au-dessus de sa tête, et annonce très sérieusement qu'elle ne sortira plus jamais. Elle y reste jusqu'au dîner.`,`She climbs in before anyone can say a word. She lies down, pulls the sail over her head, and announces very seriously that she's never coming out. She stays there until supper.`),
+ N(`À ce moment-là, Lettie sort de l'écoutille avec {kid} dans les bras, encore toute ensommeillée, les boucles en bataille. Le bébé voit le lit. Elle voit la voile blanche qui bouge dans le vent. Elle arrête de pleurnicher net.`,`At that moment Lettie comes up from the hatch with {kid} in her arms, still sleepy, curls every which way. The baby sees the bed. She sees the white sail moving in the wind. She stops grizzling at once.`),
+ D('lune','a',`Aaaah !`,`Aaaah!`),
+ N(`Elle tend les bras vers le lit-bateau en gigotant si fort que Lettie manque de la lâcher. Tu la poses dedans. Elle attrape la voile à deux mains, la tire au-dessus de sa tête, et éclate de rire. Elle y fait sa sieste jusqu'au dîner.`,`She reaches for the ship-bed, wriggling so hard Lettie nearly drops her. You set her in it. She grabs the sail in both hands, pulls it over her head and bursts out laughing. She naps in it until dinner.`),
 ],[]),
 {bg:'bedroom',mus:'tender',card:['La nuit','Night'],sub:['',''],where:['La cabine de poupe','The stern cabin']},
 {st:['lv','mc']},

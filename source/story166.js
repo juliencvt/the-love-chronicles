@@ -30,7 +30,7 @@ D('mc','h',`Qui a voté contre ?`,`Who voted against?`),
 D('matthias','h',`Kit. Il voulait un perroquet. On négocie.`,`Kit. He wanted a parrot. We're negotiating.`),
 ...IF('fiF',[
  {st:['lune','mc']},
- N(`{kid} traverse le pont en courant, un crabe vivant dans chaque main, poursuivie par Kit qui hurle qu'ils sont à lui. Elle se cache derrière tes jambes. Le crabe de gauche te pince la cheville. Tu ne dis rien. Tu es capitaine. Tu as connu pire.`,`{kid} races across the deck with a live crab in each hand, chased by Kit shouting they're his. She hides behind your legs. The left crab pinches your ankle. You say nothing. You're a captain. You've known worse.`),
+ N(`{kid} traverse le pont à quatre pattes, à une vitesse terrifiante, un crabe vivant dans la main, poursuivie par Kit qui hurle qu'il est à lui. Elle se réfugie derrière tes jambes. Le crabe te pince la cheville. Tu ne dis rien. Tu es capitaine. Tu as connu pire.`,`{kid} crawls across the deck at terrifying speed, a live crab in her fist, chased by Kit yelling that it's his. She takes refuge behind your legs. The crab pinches your ankle. You say nothing. You're a captain. You've known worse.`),
 ],[
  N(`Toi, tu es assise à l'ombre de la grand-voile, une main posée sur ton ventre. Rien ne se voit encore. Mais tu sais que quelqu'un est là. Et chaque fois que tu y penses, tu as envie de rire sans raison.`,`You're sitting in the mainsail's shade, one hand on your belly. Nothing shows yet. But you know someone is there. And every time you think about it, you want to laugh for no reason.`),
 ]),
